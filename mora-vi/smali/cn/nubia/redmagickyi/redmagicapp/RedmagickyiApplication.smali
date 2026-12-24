@@ -320,12 +320,6 @@
 
     invoke-static {p0}, Lcn/nubia/redmagickyi/util/e;->a(Landroid/app/Application;)Landroid/util/DisplayMetrics;
 
-    const-string v0, "APP"
-
-    const-string v1, "application onCreate"
-
-    invoke-static {p0, v0, v1}, Lcn/nubia/redmagickyi/redmagicapp/MoraLogger;->log(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
-
     invoke-direct {p0}, Lcn/nubia/redmagickyi/redmagicapp/RedmagickyiApplication;->e()V
 
     invoke-static {}, Lb/a/e/g/a/b/a;->b()Lb/a/e/g/a/b/a;
